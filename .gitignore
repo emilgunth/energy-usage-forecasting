@@ -1,0 +1,23 @@
+# macOS junk
+.DS_Store
+
+# Python backend
+backend/__pycache__/
+backend/.venv/
+backend/*.pyc
+
+# Next.js frontend
+frontend/.next/
+frontend/node_modules/
+frontend/.turbo/
+
+# Logs
+*.log
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.~lock.*#
+.ipynb_checkpoints/
+.venv/
